@@ -1,0 +1,9 @@
+{
+  "query": "ALTER TABLE `operations` MODIFY COLUMN `operationType` enum('simple_bet','double_attempt','arbitrage','odds_boost','freebet','freebet_extraction') NOT NULL;\nALTER TABLE `operations` MODIFY COLUMN `result` enum('pending','green','red','cashout','cancelled') NOT NULL DEFAULT 'pending';\nALTER TABLE `bets` ADD `isFreebet` int DEFAULT 0 NOT NULL;\nALTER TABLE `bets` ADD `boostType` enum('none','25','30','50') DEFAULT 'none' NOT NULL;\nALTER TABLE `bets` ADD `finalOdds` decimal(8,4) NOT NULL;\nALTER TABLE `operations` ADD `cashoutProfit` decimal(12,2);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4BR6LtJHWpbjvGk.9f8046a1615a --database ZktHv5BsTmZfEZiQAULikj --execute ALTER TABLE `operations` MODIFY COLUMN `operationType` enum('simple_bet','double_attempt','arbitrage','odds_boost','freebet','freebet_extraction') NOT NULL;\nALTER TABLE `operations` MODIFY COLUMN `result` enum('pending','green','red','cashout','cancelled') NOT NULL DEFAULT 'pending';\nALTER TABLE `bets` ADD `isFreebet` int DEFAULT 0 NOT NULL;\nALTER TABLE `bets` ADD `boostType` enum('none','25','30','50') DEFAULT 'none' NOT NULL;\nALTER TABLE `bets` ADD `finalOdds` decimal(8,4) NOT NULL;\nALTER TABLE `operations` ADD `cashoutProfit` decimal(12,2);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 6505
+}

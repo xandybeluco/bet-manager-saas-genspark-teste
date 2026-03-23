@@ -1,0 +1,1 @@
+ALTER TABLE `bets` ADD `result` enum('pending','green','red','cashout','cancelled') DEFAULT 'pending' NOT NULL;

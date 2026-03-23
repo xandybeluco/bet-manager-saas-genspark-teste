@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1773324159712,
+      "tag": "0000_bizarre_famine",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1773324261505,
+      "tag": "0001_blushing_spitfire",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1773324861139,
+      "tag": "0002_lucky_garia",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1773326186769,
+      "tag": "0003_known_jigsaw",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1773332630766,
+      "tag": "0004_careless_jackal",
+      "breakpoints": true
+    }
+  ]
+}
