@@ -1,0 +1,1 @@
+ALTER TABLE `bookmakers` ADD `totalProfit` decimal(12,2) DEFAULT '0' NOT NULL;
